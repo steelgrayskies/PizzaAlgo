@@ -1,0 +1,5 @@
+﻿Decide what kind of pizza.
+Decide what toppings.
+Decide what size pizza.
+Decide what pizza restaurant.
+Decide what time to order pizza.
